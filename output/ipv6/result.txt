@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-16 17:48:47,https://iptv.catvod.com/live.php?id=CCTV1
+2026-12-23 01:32:36,https://iptv.catvod.com/live.php?id=CCTV1
 
 📺央视频道,#genre#
 CCTV-1,https://iptv.catvod.com/live.php?id=CCTV1
@@ -1490,7 +1490,6 @@ CETV-4,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227331/index.m3u
 翡翠台,https://cdn.iptv8k.top/dl/jrys.php?id=3&time=20240926215313&ip=111.229.253.40『线路08』
 翡翠台,https://cdn.iptv8k.top/dl/jrys.php?id=3&time=20240926215313&ip=111.229.253.40
 翡翠台,http://r.jdshipin.com/GeWKr
-翡翠台,http://mytv.cdn.loc.cc/o12.php?id=fct
 翡翠台,http://cdn6.163189.xyz/163189/fct4k
 翡翠台,https://live.catvod.com/live.php?id=jade_xue
 翡翠台,https://o11.163189.xyz/stream/tvb/fct/
