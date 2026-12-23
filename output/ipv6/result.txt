@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-23 01:32:36,https://iptv.catvod.com/live.php?id=CCTV1
+2026-12-23 10:00:33,https://iptv.catvod.com/live.php?id=CCTV1
 
 📺央视频道,#genre#
 CCTV-1,https://iptv.catvod.com/live.php?id=CCTV1
